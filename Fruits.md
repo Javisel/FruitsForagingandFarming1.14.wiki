@@ -13,8 +13,8 @@ Fruits are meant to lightly compliment the foraging aspect of Minecraft. While n
   - Kiwi ![](https://cdn.discordapp.com/attachments/647806965250260993/668642539133337600/kiwi.png)
   - Lemon ![](https://cdn.discordapp.com/attachments/647806965250260993/668642547056508928/lemon.png)
   - Lime ![](https://cdn.discordapp.com/attachments/647806965250260993/668642553834504193/lime.png)
-  - Mango
-  - Orange
-  - Pear
-  - Pineapple
-  - Plum
+  - Mango ![](https://cdn.discordapp.com/attachments/647806965250260993/668642560838991873/mango.png)
+  - Orange ![](https://cdn.discordapp.com/attachments/647806965250260993/668642569323806738/orange.png)
+  - Pear ![](https://cdn.discordapp.com/attachments/647806965250260993/668642575959326740/pear.png)
+  - Pineapple ![](https://cdn.discordapp.com/attachments/647806965250260993/668642587909029888/pineapple.png)
+  - Plum ![](https://cdn.discordapp.com/attachments/647806965250260993/668642596230266880/plum.png)
